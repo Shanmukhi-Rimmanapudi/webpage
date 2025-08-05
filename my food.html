@@ -1,0 +1,289 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>My Food</title>
+  <style>
+    body {
+      font-family: Georgia, serif;
+      margin: 0;
+      padding: 20px;
+      background-color: #f9f9f9;
+    }
+
+    .center-title {
+      text-align: center;
+      font-size: 2em;
+      margin-bottom: 20px;
+    }
+
+    .pagination {
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      gap: 20px;
+      font-family: Arial, sans-serif;
+      font-size: 18px;
+      margin-top: 50px;
+    }
+
+    .pagination a {
+      text-decoration: none;
+      color: black;
+      padding: 10px 15px;
+      border-radius: 3px;
+    }
+
+    .pagination a.active {
+      background-color: black;
+      color: white;
+    }
+
+    .container {
+      display: flex;
+      justify-content: center;
+      gap: 20px;
+      flex-wrap: wrap;
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .card {
+      width: 220px;
+      text-align: center;
+      background-color: white;
+      box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+      border-radius: 5px;
+      overflow: hidden;
+    }
+
+    .card img {
+      width: 100%;
+      height: auto;
+      display: block;
+    }
+
+    .card h3 {
+      font-size: 1.2em;
+      padding: 10px;
+      margin: 0;
+    }
+
+    .card p {
+      padding: 0 10px 10px 10px;
+      font-size: 0.9em;
+      color: #333;
+    }
+
+    .about {
+      text-align: center;
+      padding: 40px 20px;
+    }
+
+    .about img {
+      width: 100%;
+      max-width: 700px;
+    }
+
+    .footer {
+      text-align: center;
+      padding: 20px;
+      background-color: #ddd;
+    }
+
+    .footer-container {
+      display: flex;
+      justify-content: space-between;
+      gap: 40px;
+    }
+
+    .footer-section {
+      width: 30%;
+    }
+
+    .footer-section h3 {
+      font-size: 1.3em;
+      margin-bottom: 15px;
+    }
+
+    .footer-section p {
+      font-size: 0.95em;
+      line-height: 1.6em;
+    }
+
+    .blog-post {
+      display: flex;
+      gap: 10px;
+      margin-bottom: 15px;
+      align-items: center;
+    }
+
+    .blog-post img {
+      width: 50px;
+      height: 50px;
+      object-fit: cover;
+    }
+
+    .blog-post-title {
+      font-weight: bold;
+      margin: 0;
+    }
+
+    .blog-post-desc {
+      margin: 0;
+      font-size: 0.9em;
+    }
+
+    .tags {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 8px;
+    }
+
+    .tag {
+      padding: 5px 10px;
+      background-color: #666;
+      color: white;
+      font-size: 0.9em;
+    }
+
+    .tag.active {
+      background-color: black;
+    }
+    .section-line {
+  border: none;
+  border-top: 1px solid #eee;
+  margin: 40px 0;
+    }
+    hr {
+  border: none;
+  border-top: 1px solid #e0e0e0; 
+  margin: 10px 0;
+    }
+
+  </style>
+</head>
+<body>
+
+  <h2 class="center-title">My Food</h2>
+
+  <div class="container">
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="Sandwich">
+      <h3>The Perfect Sandwich, A Real NYC Classic</h3>
+      <p>Just some random text, lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/steak.jpg" alt="Steak">
+      <h3>Let Me Tell You About This Steak</h3>
+      <p>Once again, some random text to lorem lorem lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/cherries.jpg" alt="Cherries">
+      <h3>Cherries, interrupted</h3>
+      <p>Lorem ipsum text praesent tincidunt ipsum lipsum.<br><br>What else?</p>
+    </div>
+
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/wine.jpg" alt="Pasta and Wine">
+      <h3>Once Again, Robust Wine and Vegetable Pasta</h3>
+      <p>Lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/popsicle.jpg" alt="Popsicle">
+      <h3>All I Need Is a Popsicle</h3>
+      <p>Lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/salmon.jpg" alt="Salmon">
+      <h3>Salmon For Your Skin</h3>
+      <p>Once again, some random text to lorem lorem lorem lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/sandwich.jpg" alt="Sandwich">
+      <h3>The Perfect Sandwich, A Real Classic</h3>
+      <p>Just some random text, lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+    </div>
+
+    <div class="card">
+      <img src="https://www.w3schools.com/w3images/croissant.jpg" alt="Le French">
+      <h3>Le French</h3>
+      <p>Lorem lorem lorem lorem ipsum text praesent tincidunt ipsum lipsum.</p>
+    </div>
+  </div>
+
+  <div class="pagination">
+    <a href="#">&laquo;</a>
+    <a href="#" class="active">1</a>
+    <a href="#">2</a>
+    <a href="#">3</a>
+    <a href="#">4</a>
+    <a href="#">&raquo;</a>
+  </div>
+
+  <hr class="section-line">
+
+  <div class="about">
+    <h2>About Me, The Food Man</h2>
+    <img src="https://www.w3schools.com/w3images/chef.jpg" alt="Chef">
+    <h3>I am Who I Am!</h3>
+    <em style="color: black;">With Passion For Real, Good Food</em>
+    <p>
+      Just me, myself and I, exploring the universe of unknownment. I have a heart of love and an interest of lorem ipsum and mauris neque quam blog. I want to share my world with you. Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla. Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.
+  </div>
+  <hr class="section-line">
+
+  <div class="footer-container">
+    <div class="footer-section">
+      <h3>FOOTER</h3>
+      <p>Praesent tincidunt sed tellus ut rutrum. Sed vitae justo condimentum, porta lectus vitae, ultricies congue gravida diam non fringilla.</p>
+      <p>Powered by <a href="#">w3.css</a></p>
+    </div>
+
+    <div class="footer-section">
+      <h3>BLOG POSTS</h3>
+      <div class="blog-post">
+        <img src="https://www.w3schools.com/w3images/workshop.jpg" alt="Blog 1">
+        <div>
+          <p class="blog-post-title">Lorem</p>
+          <p class="blog-post-desc">Sed mattis nunc</p>
+        </div>
+      </div>
+      <hr>
+      <div class="blog-post">
+        <img src="https://www.w3schools.com/w3images/gondol.jpg" alt="Blog 2">
+        <div>
+          <p class="blog-post-title">Ipsum</p>
+          <p class="blog-post-desc">Praes tinc sed</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="footer-section">
+      <h3>POPULAR TAGS</h3>
+      <div class="tags">
+        <span class="tag active">Travel</span>
+        <span class="tag">New York</span>
+        <span class="tag">Dinner</span>
+        <span class="tag">Salmon</span>
+        <span class="tag">France</span>
+        <span class="tag">Drinks</span>
+        <span class="tag">Ideas</span>
+        <span class="tag">Flavors</span>
+        <span class="tag">Cuisine</span>
+        <span class="tag">Chicken</span>
+        <span class="tag">Dressing</span>
+        <span class="tag">Fried</span>
+        <span class="tag">Fish</span>
+        <span class="tag">Duck</span>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>
